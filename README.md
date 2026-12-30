@@ -213,7 +213,7 @@ Passionate about competitive programming, software development, problem-solving,
 
 [![GitHub](https://img.shields.io/badge/GitHub-EhsanAhmed2186-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EhsanAhmed2186)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ehsan_Ahmed-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ehsanahmed2186/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ehsan_Ahmed-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ehsanuahmed2186/)
 
 ---
 
